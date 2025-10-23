@@ -3,11 +3,6 @@ import React from 'react';
 import { easyX, dispatch } from '../easyx';
 
 class Container extends React.Component {
-  constructor(props) {
-    super(props)
-    console.log(this.props)
-    // this.props.text = 'Container'
-  }
   state = {}
   onClick = () => {
     this.props.onClick(this.props.title)
@@ -20,28 +15,28 @@ class Container extends React.Component {
     );
   }
 }
-class WrapContainer extends React.Component {
-  constructor(props) {
-    super(props)
-    console.log(this.props)
-    // dispatch({ a: 3 })
-    // this.props.text = 'Container'
+
+class ShareContainer extends React.Component {
+  state = {
+    name: '旧值'
   }
-  state = {}
   onClick = () => {
-    dispatch({ title: 'easyX' })
+    // dispatch({ title: 'easyX' })
+    this.setState({ name: '新值' });
   }
   render() {
-    console.log(this.props)
+    console.log(this)
+    debugger
     return (
       <div className="Container" onClick={this.onClick}>
         点我
+        {this.state.name}
       </div>
     );
   }
 }
 
-const EContainer = easyX(WrapContainer);
+const EContainer = easyX(ShareContainer);
 
 function App() {
   return (
