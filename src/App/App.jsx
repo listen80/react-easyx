@@ -25,8 +25,6 @@ class ShareContainer extends React.Component {
     this.setState({ name: '新值' });
   }
   render() {
-    console.log(this)
-    debugger
     return (
       <div className="Container" onClick={this.onClick}>
         点我

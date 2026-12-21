@@ -7,11 +7,9 @@ const getState = () => state
 const easyX = (o) => class EzXComponent extends React.Component {
   constructor(...props) {
     super(...props)
-    handles.push(this.dispatch = () => { 
-      console.log(this)
-      debugger
+    handles.push(this.dispatch = () => {
       this.setState(state)
-     })
+    })
   }
   componentWillUnmount() {
     handles.splice(handles.indexOf(this.dispatch), 1)
