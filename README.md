@@ -4,7 +4,7 @@
 
 ## 预览
 
-<https://listen80.github.io/react-easyx/>（构建产物在 `build/`）
+<https://listen80.github.io/react-easyx/build/index.html>（构建产物在 `build/`；根路径为 README 介绍页）
 
 ## 核心思路
 
