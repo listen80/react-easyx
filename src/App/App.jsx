@@ -1,46 +1,19 @@
 import './App.css';
 import React from 'react';
-import { easyX, dispatch } from '../easyx';
-
-class Container extends React.Component {
-  state = {}
-  onClick = () => {
-    this.props.onClick(this.props.title)
-  }
-  render() {
-    return (
-      <div className="Container" onClick={this.onClick}>
-        {this.props.title}
-      </div>
-    );
-  }
-}
-
-class ShareContainer extends React.Component {
-  state = {
-    name: '旧值'
-  }
-  onClick = () => {
-    // dispatch({ title: 'easyX' })
-    this.setState({ name: '新值' });
-  }
-  render() {
-    return (
-      <div className="Container" onClick={this.onClick}>
-        点我
-        {this.state.name}
-      </div>
-    );
-  }
-}
-
-const EContainer = easyX(ShareContainer);
+import ParentChild from './ParentChild';
+import Sibling from './Sibling';
+import GlobalStore from './GlobalStore';
 
 function App() {
   return (
     <div className="App">
-      <EContainer x={1}></EContainer>
-      <Container></Container>
+      <header className="App-title">
+        <h1>react-easyx 跨组件数据传递示例</h1>
+        <p>三种常见通信方式：父子 props / 回调、兄弟状态提升、easyX 全局发布订阅</p>
+      </header>
+      <ParentChild />
+      <Sibling />
+      <GlobalStore />
     </div>
   );
 }
