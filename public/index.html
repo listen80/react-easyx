@@ -28,6 +28,9 @@
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
+    <!-- React / ReactDOM 由 CDN UMD 提供：craco externals 已把它们外链，不打进 bundle -->
+    <script crossorigin src="https://cdn.jsdelivr.net/npm/react@16.14.0/umd/react.production.min.js"></script>
+    <script crossorigin src="https://cdn.jsdelivr.net/npm/react-dom@16.14.0/umd/react-dom.production.min.js"></script>
     <div id="root"></div>
     <!--
       This HTML file is a template.

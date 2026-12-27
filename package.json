@@ -9,15 +9,16 @@
     "web-vitals": "^2.1.4"
   },
   "devDependencies": {
+    "@craco/craco": "7.1.0",
     "@testing-library/dom": "8.19.1",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "12.1.5",
     "@testing-library/user-event": "^13.5.0"
   },
   "scripts": {
-    "start": "set PORT=9005&&react-scripts start",
-    "build": "set PUBLIC_URL=.&&react-scripts build",
-    "test": "react-scripts test"
+    "start": "set PORT=9005&&craco start",
+    "build": "set PUBLIC_URL=.&&craco build",
+    "test": "craco test"
   },
   "eslintConfig": {
     "extends": [
